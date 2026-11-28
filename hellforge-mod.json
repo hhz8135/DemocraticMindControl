@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "local.democratic-mind-control",
+  "name": "民主心灵控制器",
+  "version": "0.3.0",
+  "author": "local",
+  "description": "单人或房主任务中，G-23 眩晕手雷引爆后由近到远策反爆心 10 米内所有合格的存活原版敌方 AI，全局最多追踪 48 个存活单位。适用于 HellForge SDK 20、Bingus Shared Loader v20+ 与游戏构建 25480438。",
+  "gameplay": true,
+  "coop": "shared",
+  "code": {
+    "entry": "democratic_mind_control.dll",
+    "dll": "democratic_mind_control.dll",
+    "sdk": 20,
+    "prebuilt": true,
+    "game": "25480438"
+  }
+}
